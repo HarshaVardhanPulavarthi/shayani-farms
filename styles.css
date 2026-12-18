@@ -666,7 +666,7 @@ h1, h2, h3, h4 {
 
 .pantry-row {
   display: grid;
-  grid-template-columns: 1fr auto;
+  grid-template-columns: 1fr;
   align-items: center;
   gap: 1.25rem 2.25rem;
   padding: 1.5rem 0.5rem;

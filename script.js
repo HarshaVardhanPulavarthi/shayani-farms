@@ -114,7 +114,6 @@ document.addEventListener("DOMContentLoaded", () => {
                 <h4 class="pantry-name">${item.name}</h4>
                 <p class="pantry-desc">${item.desc}</p>
               </div>
-              <a href="order.html" class="inline-order-link pantry-order">Order &rarr;</a>
             </div>
           `
           )
