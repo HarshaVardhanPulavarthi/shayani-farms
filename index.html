@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shayani Farms — Organic Mangos, Native Cows &amp; Traditional Grains</title>
+  <meta name="description" content="Shayani Farms is an organic farm growing chemical-free mangos, ragi, rice, pulses, amla, and tamarind alongside our native cows." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Fraunces:ital,opsz,SOFT,WONK,wght@0,9..144,85,1,400..600;1,9..144,85,1,400..500&family=Lora:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=2" />
+</head>
+<body>
+  <!-- Always-Visible Top Navigation Banner -->
+  <header class="top-banner" id="top-banner">
+    <div class="container banner-inner">
+      <a href="#top" class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22V10" />
+            <path d="M12 14c-4 0-7-2.8-7-6.5C9 7.5 12 10 12 14Z" />
+            <path d="M12 10c4 0 7-2.8 7-6.5-4 0-7 2.5-7 6.5Z" />
+          </svg>
+        </span>
+        <span>Shayani Farms</span>
+      </a>
+
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="banner-tabs" aria-label="Main Tabs">
+        <a href="#story" class="tab-link active" data-section="story">Our Story</a>
+        <a href="#products" class="tab-link" data-section="products">Our Products</a>
+        <a href="#gallery" class="tab-link" data-section="gallery">Gallery</a>
+        <a href="#contact" class="tab-link" data-section="contact">Location &amp; Contact</a>
+        <a href="order.html" class="tab-link tab-order">Order Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Atmospheric Opening Hero -->
+    <section class="hero-opening">
+      <div class="hero-photo-wrap">
+        <img src="assets/images/hero-orchard.jpg" alt="Sunlit organic mango orchard at Shayani Farms" />
+        <div class="hero-scrim" aria-hidden="true"></div>
+      </div>
+      <div class="container hero-copy-wrap">
+        <span class="eyebrow-mono">Bommarasanpalli, Tamil Nadu &bull; 8 Acres &bull; Est. 2020</span>
+        <h1>Rooted in red earth, <em>harvested by the season.</em></h1>
+        <p>Started by tech professionals from Bangalore going back to their roots—an 8-acre experimental food forest 80 km from the city.</p>
+        <div class="hero-actions">
+          <a href="#story" class="pill-btn primary">Read Our Story &darr;</a>
+          <a href="order.html" class="pill-btn ghost">Order Now &rarr;</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 1. Our Story (One Paragraph + Chronological Timeline) -->
+    <section id="story" class="story-section">
+      <div class="container">
+        <div class="story-lead-wrap reveal">
+          <span class="eyebrow-mono">01 &mdash; Our Story</span>
+          <h2>Minimum interference, learning from nature.</h2>
+          <p class="story-paragraph">
+            Started by tech professionals from Bangalore who always wanted to explore farming and go back to their roots, Shayani Farms is an experimental attempt at growing a food forest by accepting nature as it is. Spread across 8 acres in Bommarasanpalli, Tamil Nadu—80 km from Bangalore—it is our effort to learn from traditional methods, to live and grow our food in a sustainable way. <em>Shayani</em> (Ekadashi) is the period when God is said to rest and let the world run in auto-mode. That is what we try here: observe natural processes, minimize our intervention, and mimic nature.
+          </p>
+        </div>
+
+        <!-- Timeline: Bought Farm -> Built House -> Bought Cows -> Trees & Crops -> Harvest -->
+        <div class="timeline-stream" id="timeline-stream" aria-live="polite">
+          <!-- Populated from timeline-data.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Our Products -->
+    <section id="products" class="products-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="eyebrow-mono">02 &mdash; Our Products</span>
+            <h2>Small-Batch Farm Pantry.</h2>
+          </div>
+          <p>Handcrafted from our organic harvests using traditional Andhra and Maharashtrian recipes.</p>
+        </div>
+
+        <!-- Handcrafted Small-Batch Pantry -->
+        <div class="pantry-wrap">
+          <div class="side-crops-header reveal">
+            <span>Browse by Category</span>
+            <div class="pantry-filters" id="pantry-filters" role="tablist" aria-label="Product categories">
+              <button type="button" class="filter-btn active" data-cat="all">All</button>
+              <button type="button" class="filter-btn" data-cat="pickles">Pickles &amp; Relishes</button>
+              <button type="button" class="filter-btn" data-cat="concentrates">Concentrates &amp; Sweets</button>
+              <button type="button" class="filter-btn" data-cat="masalas">Masalas</button>
+            </div>
+          </div>
+
+          <div id="pantry-catalog" class="pantry-catalog" aria-live="polite">
+            <!-- Populated from timeline-data.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Gallery -->
+    <section id="gallery" class="gallery-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="eyebrow-mono">03 &mdash; Gallery</span>
+            <h2>Life across the seasons.</h2>
+          </div>
+        </div>
+
+        <div class="gallery-grid" id="gallery-grid">
+          <!-- Populated from timeline-data.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Location & Contact -->
+    <section id="contact" class="contact-section">
+      <div class="container">
+        <div class="contact-wrap reveal">
+          <span class="eyebrow-mono">04 &mdash; Location &amp; Contact</span>
+          <h2>Visit or write to Shayani Farms.</h2>
+          <p class="contact-lead">
+            Have questions about seasonal mango batches, want to visit the orchard, or check grain availability? Message us on WhatsApp, follow us on Instagram, or place an order directly.
+          </p>
+
+          <div class="contact-grid">
+            <div class="contact-col">
+              <strong>Farm Location</strong>
+              <span id="contact-location">Bommarasanpalli, Tamil Nadu (80 km from Bangalore)</span>
+              <a id="contact-maps-link" href="https://share.google/yjkT4Gs2w3VkMr5Vi" target="_blank" rel="noopener noreferrer" class="contact-sub-link">Open in Google Maps &rarr;</a>
+            </div>
+
+            <div class="contact-col">
+              <strong>WhatsApp &amp; Phone</strong>
+              <a id="contact-phone" href="tel:+919902246827">+91 99022 46827</a>
+            </div>
+
+            <div class="contact-col">
+              <strong>Instagram</strong>
+              <a id="contact-instagram-link" href="https://www.instagram.com/shayanifarmdiary/" target="_blank" rel="noopener noreferrer">@shayanifarmdiary</a>
+            </div>
+          </div>
+
+          <div class="contact-actions">
+            <a href="order.html" class="pill-btn primary">Order Now &rarr;</a>
+            <a id="whatsapp-btn" href="#" target="_blank" rel="noopener noreferrer" class="pill-btn whatsapp">Chat on WhatsApp</a>
+            <a id="instagram-btn" href="#" target="_blank" rel="noopener noreferrer" class="pill-btn instagram">Follow on Instagram</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="current-year"></span> Shayani Farms &bull; Grown organically in red earth.</p>
+      <div class="footer-links">
+        <a href="#story">Our Story</a>
+        <a href="#products">Our Products</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Location &amp; Contact</a>
+        <a href="order.html">Order Now</a>
+        <a id="footer-instagram" href="#" target="_blank" rel="noopener noreferrer">Instagram</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Fullscreen Photo Lightbox -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Photo preview">
+    <button class="lightbox-close" id="lightbox-close" aria-label="Close photo">&times;</button>
+    <div class="lightbox-content">
+      <img id="lightbox-img" src="" alt="" />
+      <p id="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <script src="timeline-data.js?v=2"></script>
+  <script src="script.js?v=2"></script>
+</body>
+</html>

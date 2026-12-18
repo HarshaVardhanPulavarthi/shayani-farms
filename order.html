@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Order Now — Shayani Farms</title>
+  <meta name="description" content="Order fresh organic mangos, ragi, rice, pulses, amla, and tamarind directly from Shayani Farms." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Fraunces:ital,opsz,SOFT,WONK,wght@0,9..144,85,1,400..600;1,9..144,85,1,400..500&family=Lora:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=2" />
+</head>
+<body class="order-page">
+  <!-- Always-Visible Top Navigation Banner -->
+  <header class="top-banner" id="top-banner">
+    <div class="container banner-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22V10" />
+            <path d="M12 14c-4 0-7-2.8-7-6.5C9 7.5 12 10 12 14Z" />
+            <path d="M12 10c4 0 7-2.8 7-6.5-4 0-7 2.5-7 6.5Z" />
+          </svg>
+        </span>
+        <span>Shayani Farms</span>
+      </a>
+
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="banner-tabs" aria-label="Main Tabs">
+        <a href="index.html#story" class="tab-link">Our Story</a>
+        <a href="index.html#products" class="tab-link">Our Products</a>
+        <a href="index.html#gallery" class="tab-link">Gallery</a>
+        <a href="index.html#contact" class="tab-link">Location &amp; Contact</a>
+        <a href="order.html" class="tab-link tab-order active">Order Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="order-canvas">
+      <div class="container">
+        <div class="order-intro reveal">
+          <span class="eyebrow-mono">05 &mdash; Order Now</span>
+          <h1>From our orchard, straight to your table.</h1>
+          <p>
+            Fill out our Google Form right here on the page. Once submitted, we check current batch availability and confirm delivery or pickup details with you on WhatsApp.
+          </p>
+        </div>
+
+        <div class="order-steps-line reveal">
+          <div class="order-step-item">
+            <span>01</span>
+            <strong>Choose Your Produce</strong>
+            <p>Seasonal mangos, ragi, traditional rice, pulses, amla, or tamarind.</p>
+          </div>
+          <div class="order-step-item">
+            <span>02</span>
+            <strong>Submit Below</strong>
+            <p>Interact directly with the order form embedded right inside this page.</p>
+          </div>
+          <div class="order-step-item">
+            <span>03</span>
+            <strong>WhatsApp Confirmation</strong>
+            <p>We’ll message you once your harvest batch is packed and ready.</p>
+          </div>
+        </div>
+
+        <!-- Embedded Google Form Stage -->
+        <div class="form-stage reveal" id="form-shell">
+          <div class="form-placeholder" id="form-placeholder" hidden>
+            <div class="form-placeholder-inner">
+              <span class="eyebrow-mono">Google Form Embed Ready</span>
+              <h2>Connect Your Google Form</h2>
+              <p>
+                Open <code>timeline-data.js</code> and replace <code>googleFormEmbedUrl</code> with your Google Form embed link (<code>Send &rarr; &lt;&gt; Embed HTML &rarr; src="..."</code>). Your interactive form will appear right here.
+              </p>
+              <div class="contact-actions" style="justify-content: center; margin-top: 2rem;">
+                <a id="placeholder-whatsapp" href="#" target="_blank" rel="noopener noreferrer" class="pill-btn whatsapp">Order via WhatsApp Meanwhile</a>
+                <a href="index.html" class="pill-btn dark">Back to Farm Story</a>
+              </div>
+            </div>
+          </div>
+
+          <iframe
+            id="google-form-iframe"
+            title="Shayani Farms Order Form"
+            src=""
+            frameborder="0"
+            marginheight="0"
+            marginwidth="0"
+            loading="lazy"
+          >Loading…</iframe>
+        </div>
+
+        <div class="order-note reveal">
+          <p>
+            Trouble viewing the form?
+            <a id="direct-form-link" href="#" target="_blank" rel="noopener noreferrer">Open Google Form in a new tab &rarr;</a>
+            &nbsp;&bull;&nbsp;
+            <a id="order-whatsapp-link" href="#" target="_blank" rel="noopener noreferrer">Message us on WhatsApp</a>
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="current-year"></span> Shayani Farms &bull; Grown organically in red earth.</p>
+      <div class="footer-links">
+        <a href="index.html#story">Our Story</a>
+        <a href="index.html#products">Our Products</a>
+        <a href="index.html#gallery">Gallery</a>
+        <a href="index.html#contact">Location &amp; Contact</a>
+        <a href="order.html">Order Now</a>
+        <a id="footer-instagram" href="#" target="_blank" rel="noopener noreferrer">Instagram</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="timeline-data.js?v=2"></script>
+  <script src="script.js?v=2"></script>
+</body>
+</html>
