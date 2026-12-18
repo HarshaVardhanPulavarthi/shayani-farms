@@ -78,7 +78,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
       spread.innerHTML = `
         <div class="chapter-media lightbox-trigger" data-src="${event.image}" data-caption="${event.title}">
-          <img src="${event.image}" alt="${event.title}" loading="lazy" />
+          <img src="${event.image}" alt="${event.title}" loading="lazy" style="object-position: ${event.position || "center"};" />
         </div>
         <div class="chapter-copy">
           <span class="chapter-index">${num}</span>
@@ -154,7 +154,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
       item.innerHTML = `
         <div class="gallery-frame">
-          <img src="${photo.src}" alt="${photo.caption}" loading="lazy" />
+          <img src="${photo.src}" alt="${photo.caption}" loading="lazy" style="object-position: ${photo.position || "center"};" />
         </div>
         <figcaption class="gallery-caption">${photo.caption}</figcaption>
       `;

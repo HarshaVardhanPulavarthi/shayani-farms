@@ -45,7 +45,8 @@ const TIMELINE_EVENTS = [
     title: "Experimented With Ragi, Rice & Pulses",
     description:
       "We experimented with growing ragi, traditional rice, and pulses in seasonal patches—nurturing crop diversity and bringing home our own organic grains.",
-    image: "assets/images/timeline-4.jpg"
+    image: "assets/images/timeline-4.jpg",
+    position: "center 22%"
   },
   {
     title: "Organic Mango Harvest",
@@ -142,18 +143,24 @@ const GALLERY_PHOTOS = [
   },
   {
     src: "assets/images/timeline-3.jpg",
-    caption: "Our native cows grazing beneath the orchard shade"
+    caption: "Our native desi cows on the farm"
+  },
+  {
+    src: "assets/images/milking.jpg",
+    caption: "Morning milking beneath the orchard shade",
+    position: "center 32%"
   },
   {
     src: "assets/images/timeline-2.jpg",
-    caption: "Morning light on the farmhouse among the trees"
+    caption: "Our natural red-bricked farmhouse among the trees"
   },
   {
     src: "assets/images/timeline-4.jpg",
-    caption: "Dew-covered rice and ragi stalks in seasonal rotation"
+    caption: "Harvesting traditional rice with the hills behind",
+    position: "center 22%"
   },
   {
     src: "assets/images/timeline-1.jpg",
-    caption: "Misty dawn over the red-laterite soil"
+    caption: "Our 8-acre farm with the Bommarasanpalli hills in the backdrop"
   }
 ];
