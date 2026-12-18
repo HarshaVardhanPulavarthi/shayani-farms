@@ -134,6 +134,10 @@ const PANTRY_CATEGORIES = [
  */
 const GALLERY_PHOTOS = [
   {
+    src: "assets/images/bhoomi-santhe.jpg",
+    caption: "Shayani Farms stall at Bhoomi Santhe"
+  },
+  {
     src: "assets/images/hero-orchard.jpg",
     caption: "Golden-hour sunlight through the mango orchard"
   },
