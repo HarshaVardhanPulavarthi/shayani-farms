@@ -107,16 +107,22 @@ document.addEventListener("DOMContentLoaded", () => {
         group.className = "pantry-group";
 
         const rowsHtml = cat.items
-          .map(
-            (item) => `
-            <div class="pantry-row">
-              <div class="pantry-main">
-                <h4 class="pantry-name">${item.name}</h4>
-                <p class="pantry-desc">${item.desc}</p>
+          .map((item) => {
+            const thumbHtml = item.image
+              ? `<div class="pantry-thumb lightbox-trigger" data-src="${item.image}" data-caption="${item.name}">
+                   <img src="${item.image}" alt="${item.name}" loading="lazy" />
+                 </div>`
+              : "";
+            return `
+              <div class="pantry-row ${item.image ? "has-image" : ""}">
+                ${thumbHtml}
+                <div class="pantry-main">
+                  <h4 class="pantry-name">${item.name}</h4>
+                  <p class="pantry-desc">${item.desc}</p>
+                </div>
               </div>
-            </div>
-          `
-          )
+            `;
+          })
           .join("");
 
         group.innerHTML = `

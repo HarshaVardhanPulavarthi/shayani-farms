@@ -68,18 +68,22 @@ const PANTRY_CATEGORIES = [
     items: [
       {
         name: "Avakaya",
+        image: "assets/images/product-avakaya.jpg",
         desc: "Fiery Andhra Godavari-style raw mango pickle crafted using intense traditional flavors and age-old preservation techniques."
       },
       {
         name: "Magaya",
+        image: "assets/images/product-magaya.jpg",
         desc: "A lesser-known yet equally intriguing Godavari-style sun-cured mango pickle with deep, bold spices."
       },
       {
         name: "Methamba",
+        image: "assets/images/product-methamba.jpg",
         desc: "Authentic Maharashtrian sweet-and-tangy relish made with raw mango, jaggery, mustard, fenugreek, and red chili—beloved with parantha, bhakri, or rice."
       },
       {
         name: "Bellam Avakaya (Sweet Avakaya)",
+        image: "assets/images/product-bellam-avakaya.jpg",
         desc: "Traditional Godavari mango pickle balanced with rich, natural jaggery sweetness."
       }
     ]
@@ -91,6 +95,7 @@ const PANTRY_CATEGORIES = [
     items: [
       {
         name: "Aam Panna Concentrate",
+        image: "assets/images/product-aam-panna.jpg",
         desc: "Tangy-sweet syrup made from raw mangos, mint, cumin, and spices—dilute with water or soda for a refreshing summer cooler (3-month refrigerated shelf life)."
       },
       {
@@ -138,14 +143,6 @@ const GALLERY_PHOTOS = [
     caption: "Shayani Farms stall at Bhoomi Santhe"
   },
   {
-    src: "assets/images/hero-orchard.jpg",
-    caption: "Golden-hour sunlight through the mango orchard"
-  },
-  {
-    src: "assets/images/timeline-5.jpg",
-    caption: "Tree-ripened organic mangos on the branch"
-  },
-  {
     src: "assets/images/timeline-3.jpg",
     caption: "Our native desi cows on the farm"
   },
@@ -166,5 +163,23 @@ const GALLERY_PHOTOS = [
   {
     src: "assets/images/timeline-1.jpg",
     caption: "Our 8-acre farm with the Bommarasanpalli hills in the backdrop"
+  },
+  {
+    src: "assets/images/peacock.jpg",
+    caption: "One of the many peacocks we often spot around the farm"
+  },
+  {
+    src: "assets/images/cow-and-calf.jpg",
+    caption: "Mother cow and calf resting under the orchard shade"
+  },
+  {
+    src: "assets/images/farm-sunset.jpg",
+    caption: "Golden dusk settling over the hills and red soil",
+    position: "center 58%"
+  },
+  {
+    src: "assets/images/pond-lily.jpg",
+    caption: "Fresh water lilies blooming in the farm pond",
+    position: "center 32%"
   }
 ];
