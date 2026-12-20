@@ -1,9 +1,88 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+>
   <url>
     <loc>https://shayanifarms.com/</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
+
+    <image:image>
+      <image:loc>https://shayanifarms.com/assets/images/timeline-1.jpg</image:loc>
+      <image:title>Shayani Farms — Bommarasanpalli, Tamil Nadu</image:title>
+      <image:caption>8-acre organic farm and experimental food forest with the Bommarasanpalli hills in the backdrop</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://shayanifarms.com/assets/images/timeline-2.jpg</image:loc>
+      <image:title>Natural Red-Bricked Farmhouse at Shayani Farms</image:title>
+      <image:caption>Our natural red-bricked farmhouse on the land in Bommarasanpalli, Tamil Nadu</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://shayanifarms.com/assets/images/timeline-3.jpg</image:loc>
+      <image:title>Native Desi Cows at Shayani Farms</image:title>
+      <image:caption>Native desi cows grazing on the red soil at Shayani Farms</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://shayanifarms.com/assets/images/timeline-4.jpg</image:loc>
+      <image:title>Organic Rice Harvest at Shayani Farms</image:title>
+      <image:caption>Harvesting traditional organic rice with the hills of Bommarasanpalli behind</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://shayanifarms.com/assets/images/bhoomi-santhe.jpg</image:loc>
+      <image:title>Shayani Farms Stall at Bhoomi Santhe</image:title>
+      <image:caption>Neelam, Nati, and Totapuri organic mangos at the Shayani Farms stall at Bhoomi Santhe</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://shayanifarms.com/assets/images/milking.jpg</image:loc>
+      <image:title>Morning Milking at Shayani Farms</image:title>
+      <image:caption>Fresh morning milking beneath the orchard shade at Shayani Farms</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://shayanifarms.com/assets/images/peacock.jpg</image:loc>
+      <image:title>Peacock at Shayani Farms</image:title>
+      <image:caption>One of the many wild peacocks spotted around Shayani Farms</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://shayanifarms.com/assets/images/cow-and-calf.jpg</image:loc>
+      <image:title>Cow and Calf at Shayani Farms</image:title>
+      <image:caption>Mother desi cow and calf resting under the orchard shade</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://shayanifarms.com/assets/images/farm-sunset.jpg</image:loc>
+      <image:title>Sunset Over Shayani Farms</image:title>
+      <image:caption>Golden dusk settling over the hills and red earth of Bommarasanpalli</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://shayanifarms.com/assets/images/pond-lily.jpg</image:loc>
+      <image:title>Water Lilies in the Farm Pond</image:title>
+      <image:caption>Fresh water lilies blooming in the pond at Shayani Farms</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://shayanifarms.com/assets/images/product-avakaya.jpg</image:loc>
+      <image:title>Shayani Farms Avakaya Pickle</image:title>
+      <image:caption>Homemade Andhra Godavari-style Avakaya raw mango pickle</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://shayanifarms.com/assets/images/product-magaya.jpg</image:loc>
+      <image:title>Shayani Farms Magaya Pickle</image:title>
+      <image:caption>Homemade Godavari-style sun-cured Magaya mango pickle</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://shayanifarms.com/assets/images/product-methamba.jpg</image:loc>
+      <image:title>Shayani Farms Methamba Relish</image:title>
+      <image:caption>Authentic Maharashtrian sweet-and-tangy Methamba raw mango relish</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://shayanifarms.com/assets/images/product-bellam-avakaya.jpg</image:loc>
+      <image:title>Shayani Farms Bellam Avakaya</image:title>
+      <image:caption>Sweet jaggery-balanced Godavari Bellam Avakaya mango pickle</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://shayanifarms.com/assets/images/product-aam-panna.jpg</image:loc>
+      <image:title>Shayani Farms Aam Panna Concentrate</image:title>
+      <image:caption>Tangy-sweet raw mango Aam Panna summer cooler concentrate</image:caption>
+    </image:image>
   </url>
 </urlset>

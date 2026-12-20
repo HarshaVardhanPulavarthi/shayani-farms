@@ -1,0 +1,16 @@
+{
+  "name": "Shayani Farms",
+  "short_name": "Shayani Farms",
+  "description": "8-acre organic farm and experimental food forest in Bommarasanpalli, Tamil Nadu (80 km from Bangalore).",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f6f0e4",
+  "theme_color": "#112016",
+  "icons": [
+    {
+      "src": "assets/images/shayani-logo-s.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
