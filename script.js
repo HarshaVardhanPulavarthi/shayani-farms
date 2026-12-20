@@ -113,12 +113,33 @@ document.addEventListener("DOMContentLoaded", () => {
                    <img src="${item.image}" alt="${item.name}" loading="lazy" />
                  </div>`
               : "";
+            const hasMore = Boolean(item.fullDesc || item.shelfLife || item.storage);
+            const metaLine = [
+              item.shelfLife ? `<span><strong>Shelf life:</strong> ${item.shelfLife}</span>` : "",
+              item.storage ? `<span><strong>Storage:</strong> ${item.storage}</span>` : ""
+            ]
+              .filter(Boolean)
+              .join("");
+
+            const expandHtml = hasMore
+              ? `<div class="pantry-expand">
+                   <div class="pantry-expand-inner">
+                     ${item.fullDesc ? `<p class="pantry-full-desc">${item.fullDesc}</p>` : ""}
+                     ${metaLine ? `<div class="pantry-storage-meta">${metaLine}</div>` : ""}
+                   </div>
+                 </div>`
+              : "";
+
             return `
-              <div class="pantry-row ${item.image ? "has-image" : ""}">
+              <div class="pantry-row ${item.image ? "has-image" : ""} ${hasMore ? "is-expandable" : ""}" ${hasMore ? 'tabindex="0" role="button" aria-expanded="false"' : ""}>
                 ${thumbHtml}
                 <div class="pantry-main">
-                  <h4 class="pantry-name">${item.name}</h4>
+                  <div class="pantry-title-line">
+                    <h4 class="pantry-name">${item.name}</h4>
+                    ${hasMore ? `<span class="pantry-more-cue" aria-hidden="true">Details +</span>` : ""}
+                  </div>
                   <p class="pantry-desc">${item.desc}</p>
+                  ${expandHtml}
                 </div>
               </div>
             `;
@@ -137,6 +158,25 @@ document.addEventListener("DOMContentLoaded", () => {
     };
 
     renderPantry("all");
+
+    // Tap / keyboard toggle for expandable product descriptions (works great on phones)
+    pantryCatalog.addEventListener("click", (e) => {
+      if (e.target.closest(".lightbox-trigger")) return;
+      const row = e.target.closest(".pantry-row.is-expandable");
+      if (!row) return;
+      const expanded = row.classList.toggle("is-open");
+      row.setAttribute("aria-expanded", String(expanded));
+      const cue = row.querySelector(".pantry-more-cue");
+      if (cue) cue.textContent = expanded ? "Close −" : "Details +";
+    });
+
+    pantryCatalog.addEventListener("keydown", (e) => {
+      if (e.key !== "Enter" && e.key !== " ") return;
+      const row = e.target.closest(".pantry-row.is-expandable");
+      if (!row) return;
+      e.preventDefault();
+      row.click();
+    });
 
     if (pantryFilters) {
       pantryFilters.addEventListener("click", (e) => {

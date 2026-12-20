@@ -69,22 +69,38 @@ const PANTRY_CATEGORIES = [
       {
         name: "Avakaya",
         image: "assets/images/product-avakaya.jpg",
-        desc: "Fiery Andhra Godavari-style raw mango pickle crafted using intense traditional flavors and age-old preservation techniques."
+        desc: "Fiery Andhra Godavari-style raw mango pickle made in cold-pressed oil.",
+        fullDesc:
+          "Shayani Farms Godavari-style Andhra Avakaya pickle is an authentic, spicy, and tangy raw mango pickle made using traditional recipes from the region, featuring handpicked farm mangoes and premium spices like mustard and fenugreek seeds in cold-pressed oil. This homemade-style pickle is renowned for its bold, natural flavor, as it contains no artificial preservatives, colors, or additives, offering a rich culinary experience that is a staple with various Indian meals.",
+        shelfLife: "12 months",
+        storage: "Dry"
       },
       {
         name: "Magaya",
         image: "assets/images/product-magaya.jpg",
-        desc: "A lesser-known yet equally intriguing Godavari-style sun-cured mango pickle with deep, bold spices."
+        desc: "Sun-dried, thinly sliced Godavari-style mango pickle with bold spices.",
+        fullDesc:
+          "Shayani Farms Andhra Magaya Pickle, Godavari Style, is a tangy, spicy, and sweet traditional pickle made from sun-dried, thinly sliced raw mangoes, infused with aromatic spices like fenugreek, mustard, and chili powder, and prepared with generational, homemade techniques for a vibrant, authentic taste. The unique tang comes from the mango's natural juices, extracted during salting and turmeric marination before the slices are sun-dried to achieve a soft, chewy texture that is neither mushy nor dry.",
+        shelfLife: "12 months",
+        storage: "Dry"
       },
       {
         name: "Methamba",
         image: "assets/images/product-methamba.jpg",
-        desc: "Authentic Maharashtrian sweet-and-tangy relish made with raw mango, jaggery, mustard, fenugreek, and red chili—beloved with parantha, bhakri, or rice."
+        desc: "Authentic Maharashtrian sweet-and-tangy raw mango relish with jaggery.",
+        fullDesc:
+          "Shayani Farms' Methamba relish is a traditional Maharashtrian sweet and tangy mango pickle or chutney, cherished as an all-season side dish. It offers a complex blend of flavors—sweetness from jaggery, tanginess from raw mangoes, and a subtle bitterness from fenugreek seeds.",
+        shelfLife: "6 months",
+        storage: "Refrigerated"
       },
       {
         name: "Bellam Avakaya (Sweet Avakaya)",
         image: "assets/images/product-bellam-avakaya.jpg",
-        desc: "Traditional Godavari mango pickle balanced with rich, natural jaggery sweetness."
+        desc: "Sweet and tangy Godavari mango pickle also known as Theepi Avakaya.",
+        fullDesc:
+          "Godavari-style Bellam Avakaya is a sweet and tangy Andhra-style mango pickle made with high-quality raw mangoes, natural jaggery, and aromatic spices like fenugreek, mustard, garlic, chili powder, and turmeric. This traditional pickle, also known as Theepi Avakaya, offers a unique sweet-spicy flavor with a rich texture, perfect for adding a distinct taste to meals and known for its immunity-boosting properties and iron content from jaggery.",
+        shelfLife: "12 months",
+        storage: "Dry"
       }
     ]
   },
@@ -109,6 +125,14 @@ const PANTRY_CATEGORIES = [
       {
         name: "Aam Papad",
         desc: "Naturally sun-dried mango leather made from our farm-grown mangos."
+      },
+      {
+        name: "Mango Jelly",
+        desc: "Vibrant, natural fruit preserve crafted from handpicked, ripe organic mangoes.",
+        fullDesc:
+          "Shayani Farms mango jelly is a vibrant and natural fruit preserve crafted from handpicked, ripe organic mangoes. It captures the lush, tropical flavor of fresh mangoes and is free from artificial colors, flavors, and preservatives. Made with simple, clean ingredients, it provides a purer taste that health-conscious consumers and families can enjoy with confidence.",
+        shelfLife: "12 months",
+        storage: "Dry"
       }
     ]
   },
@@ -127,7 +151,11 @@ const PANTRY_CATEGORIES = [
       },
       {
         name: "Aamchur Powder",
-        desc: "Vibrant, tangy citrusy spice crafted from sun-dried raw mangos—a natural sour kick for chaats, curries, and snacks."
+        desc: "Tangy, citrusy dry mango powder crafted from unripe green mangoes.",
+        fullDesc:
+          "Aamchur powder, also known as dry mango powder or amchur, is a tangy, fruity spice made from unripe green mangoes. It is a staple in Indian cuisine, particularly in North Indian and Rajasthani cooking, where it is used to add a sour, citrusy flavor to dishes.",
+        shelfLife: "12 months",
+        storage: "Dry"
       }
     ]
   }
