@@ -112,19 +112,33 @@ const PANTRY_CATEGORIES = [
       {
         name: "Aam Panna Concentrate",
         image: "assets/images/product-aam-panna.jpg",
-        desc: "Tangy-sweet syrup made from raw mangos, mint, cumin, and spices—dilute with water or soda for a refreshing summer cooler (3-month refrigerated shelf life)."
+        desc: "Tangy-sweet raw mango summer cooler syrup with mint, cumin, and spices.",
+        fullDesc:
+          "Shayani Farms Aam Panna Concentrate is a tangy-sweet syrup crafted from farm-grown raw mangoes, fresh mint, roasted cumin, and traditional cooling spices. Simply dilute a spoonful with chilled water or soda for a refreshing, hydrating summer drink that revives an iconic Indian home cooler without artificial flavors or preservatives.",
+        shelfLife: "3 months",
+        storage: "Refrigerated"
       },
       {
         name: "Tamarind Paste",
-        desc: "Rich, pure paste created from organic tamarind grown right on our farm (6-month refrigerated shelf life)."
+        desc: "Rich, pure paste made from organic tamarind grown right on our farm.",
+        fullDesc:
+          "Shayani Farms Tamarind Paste is prepared from sun-ripened organic tamarind harvested from our farm trees, slowly processed into a smooth, intensely tangy cooking paste. Made with no artificial colors or fillers, it brings deep natural sourness straight to rasam, sambar, chutneys, and everyday South Indian curries.",
+        shelfLife: "6 months",
+        storage: "Refrigerated"
       },
       {
         name: "Amrakhand (Mango Yogurt)",
-        desc: "Classic Maharashtrian Mango Shrikhand dessert crafted with strained yogurt and farm mangos."
+        desc: "Classic Maharashtrian Mango Shrikhand crafted with strained yogurt and farm mangos.",
+        fullDesc:
+          "Shayani Farms Amrakhand is a velvety Maharashtrian sweet dish made from thick, strained yogurt folded gently with ripe, aromatic farm mangoes. Lightly spiced and naturally luscious, it brings together the richness of traditional Shrikhand with the bright tropical sweetness of seasonal mangoes—enjoy it chilled on its own or alongside warm pooris.",
+        storage: "Refrigerated"
       },
       {
         name: "Aam Papad",
-        desc: "Naturally sun-dried mango leather made from our farm-grown mangos."
+        desc: "Naturally sun-dried mango leather made from our farm-grown mangos.",
+        fullDesc:
+          "Shayani Farms Aam Papad is a nostalgic, chewy mango leather prepared in small batches from ripe organic mangoes grown on our farm and dried naturally under the sun. Free from artificial colors or synthetic flavors, each slice captures pure, concentrated mango sweetness with a gentle natural tang—an easy, wholesome treat for all ages.",
+        storage: "Dry"
       },
       {
         name: "Mango Jelly",
@@ -143,11 +157,17 @@ const PANTRY_CATEGORIES = [
     items: [
       {
         name: "Sambar Powder",
-        desc: "Traditional Natti sambar powder made from our farm help's own time-tested recipe."
+        desc: "Traditional Natti sambar powder made from our farm help's own time-tested recipe.",
+        fullDesc:
+          "Shayani Farms Sambar Powder is an aromatic Natti-style spice blend rooted in our farm help's own family recipe. Prepared in small batches using roasted lentils and whole traditional spices, it lends a warm, earthy depth and comforting homemade aroma to everyday sambar, vegetables, and lentil stews.",
+        storage: "Dry"
       },
       {
         name: "Turmeric Powder",
-        desc: "Grown, harvested, and sun-dried right on the farm—you only have to smell it to understand the difference from packaged powders."
+        desc: "Grown, harvested, and sun-dried right on the farm.",
+        fullDesc:
+          "Shayani Farms Turmeric Powder is grown, harvested, and sun-dried right on our 8-acre farm using natural farming practices. Deep in color and unmistakably fragrant—we couldn't hand-pound it this batch, yet you only have to open the pouch and smell it to tell the difference from ordinary packaged turmeric.",
+        storage: "Dry"
       },
       {
         name: "Aamchur Powder",
