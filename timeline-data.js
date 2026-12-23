@@ -9,8 +9,8 @@ const SITE_CONFIG = {
   farmName: "Shayani Farms",
   instagramUrl: "https://www.instagram.com/shayanifarmdiary/",
   instagramHandle: "@shayanifarmdiary",
-  whatsappNumber: "919902246827",
-  whatsappDisplay: "+91 99022 46827",
+  whatsappNumber: "919902246847",
+  whatsappDisplay: "+91 99022 46847",
   locationName: "Bommarasanpalli, Tamil Nadu (80 km from Bangalore)",
   mapsUrl: "https://share.google/yjkT4Gs2w3VkMr5Vi",
   // Google Form -> Send -> <> Embed HTML -> paste the src="..." URL below
